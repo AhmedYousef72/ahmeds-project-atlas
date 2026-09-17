@@ -1,24 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+import { HomePage } from "@/components/portfolio/HomePage";
+export const Route=createFileRoute("/")({
+  head:()=>({meta:[{title:"Ahmed Yousef — Flutter Developer"},{name:"description",content:"Flutter developer and software engineer building polished mobile apps with clean architecture, BLoC, and offline-first patterns."},{property:"og:title",content:"Ahmed Yousef — Flutter Developer"},{property:"og:description",content:"Explore Ahmed Yousef's Flutter projects, skills, and mobile development experience."},{property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}]}),
+  component:HomePage,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
