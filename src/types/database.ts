@@ -10,6 +10,7 @@ export type Database = {
     project_screenshots: { Row: { id:string; project_id:string; image_url:string; label:string; order:number } };
     experience: { Row: { id:string; title:string; company:string; start_date:string; end_date:string|null; description:string; order:number } };
     stats: { Row: { id:string; label:string; value:string; order:number } };
+    certificates: { Row: { id:string; title:string; issuer:string; provider:string; date_label:string; issued_on:string; description:string; skills:string[]; preview_image:string; file_url:string; order:number } };
     contact_messages: { Row: { id:string; name:string; email:string; subject:string; message:string; created_at:string; is_read:boolean } };
   }};
 };
