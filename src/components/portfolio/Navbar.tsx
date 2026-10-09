@@ -19,13 +19,13 @@ export function Navbar() {
       <div className="hidden items-center gap-6 lg:flex">{navLinks}</div>
       <div className="flex items-center gap-2">
         <Button variant="ghost" size="sm" onClick={changeLanguage} aria-label={uiCopy.language}><Languages/><span>{language}</span></Button>
-        <Button asChild variant="hero" size="sm" className="hidden sm:inline-flex"><a href={personalInfo.cvUrl} download><Download/>{uiCopy.downloadCv}</a></Button>
+        <Button asChild variant="hero" size="sm" className="hidden sm:inline-flex"><a href={personalInfo.cvUrl} download={personalInfo.cvFileName}><Download/>{uiCopy.downloadCv}</a></Button>
         <Sheet>
           <SheetTrigger asChild><Button variant="ghost" size="icon" className="lg:hidden" aria-label={uiCopy.menu}><Menu/></Button></SheetTrigger>
           <SheetContent className="border-border/70 bg-background/95 backdrop-blur-xl">
             <SheetHeader><SheetTitle>{personalInfo.displayName}</SheetTitle><SheetDescription>{personalInfo.title}</SheetDescription></SheetHeader>
             <div className="mt-10 flex flex-col gap-1">{navItems.map(item=><SheetClose asChild key={item.href}><a href={`/${item.href}`} className="rounded-md px-4 py-3 text-lg font-medium text-foreground hover:bg-accent">{item.label}</a></SheetClose>)}</div>
-            <Button asChild variant="hero" className="mt-8 w-full"><a href={personalInfo.cvUrl} download><Download/>{uiCopy.downloadCv}</a></Button>
+            <Button asChild variant="hero" className="mt-8 w-full"><a href={personalInfo.cvUrl} download={personalInfo.cvFileName}><Download/>{uiCopy.downloadCv}</a></Button>
           </SheetContent>
         </Sheet>
       </div>
