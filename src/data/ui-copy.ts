@@ -5,7 +5,7 @@ export const uiCopy = {
   contactEyebrow:"Let's build something", contactTitle:"Get In Touch", contactIntro:"Have a role, product, or mobile idea in mind? I'd love to hear about it.",
   form:{name:"Name",email:"Email",subject:"Subject",message:"Message",submit:"Send Message",sending:"Sending…",success:"Thanks — your message is ready for Phase 2 delivery."},
   details:"View Details", github:"GitHub", liveDemo:"Live Demo", videoDemo:"Video Demo", sourceCode:"Source Code", more:"more",
-  backProjects:"Back to projects", overview:"Overview", problem:"The Problem", solution:"The Solution", keyFeatures:"Key Features", screenshots:"Screenshots", video:"Video Demo",
+  backProjects:"Back to projects", overview:"Overview", problem:"The Problem", solution:"The Solution", keyFeatures:"Key Features", myRole:"My role", techUsed:"Technologies used", gallery:"Screenshots & gallery", images:"images", closeImage:"Close image", screenshots:"Screenshots", video:"Video Demo",
   previous:"Previous project", next:"Next project", noProject:"Project not found", noProjectBody:"This project may have moved or is not available.",
   language:"Language", arabicSoon:"Arabic content coming soon", menu:"Open navigation menu", closeMenu:"Close navigation menu",
   footerCopyright:"Ahmed Yousef © 2025", footerBuilt:"Built with React, TypeScript & Tailwind", backTop:"Back to top",
