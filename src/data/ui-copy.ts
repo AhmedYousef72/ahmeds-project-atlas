@@ -1,0 +1,15 @@
+export const uiCopy = {
+  availability:"Available for opportunities", greeting:"Hi, I'm", viewWork:"View My Work", downloadCv:"Download CV",
+  aboutEyebrow:"My story", aboutTitle:"About Me", skillsEyebrow:"My toolkit", skillsTitle:"Skills & Technologies",
+  projectsEyebrow:"Selected work", projectsTitle:"Featured Projects", experienceEyebrow:"My journey", experienceTitle:"Experience & Education",
+  contactEyebrow:"Let's build something", contactTitle:"Get In Touch", contactIntro:"Have a role, product, or mobile idea in mind? I'd love to hear about it.",
+  form:{name:"Name",email:"Email",subject:"Subject",message:"Message",submit:"Send Message",sending:"Sending…",success:"Thanks — your message is ready for Phase 2 delivery."},
+  details:"View Details", github:"GitHub", liveDemo:"Live Demo", videoDemo:"Video Demo", sourceCode:"Source Code", more:"more",
+  backProjects:"Back to projects", overview:"Overview", problem:"The Problem", solution:"The Solution", keyFeatures:"Key Features", screenshots:"Screenshots", video:"Video Demo",
+  previous:"Previous project", next:"Next project", noProject:"Project not found", noProjectBody:"This project may have moved or is not available.",
+  language:"Language", arabicSoon:"Arabic content coming soon", menu:"Open navigation menu", closeMenu:"Close navigation menu",
+  footerCopyright:"Ahmed Yousef © 2025", footerBuilt:"Built with React, TypeScript & Tailwind", backTop:"Back to top",
+  imagePlaceholder:"IMAGE PLACEHOLDER",
+  certificatesEyebrow:"Always learning", certificatesTitle:"Certificates", certificatesIntro:"Courses and programs I've completed to sharpen my Flutter and professional skills.",
+  viewCertificate:"View certificate", viewAllCertificates:"View all certificates", backHome:"Back to home", techOrbit:["Flutter","Dart","Firebase"],
+};
