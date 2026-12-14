@@ -1,5 +1,13 @@
 import { ArrowUp } from "lucide-react";
-import { navItems, personalInfo, socials, uiCopy } from "@/data/portfolio";
+import { navItems, socials } from "@/data/portfolio";
 import { Button } from "@/components/ui/button";
+import { useLocale } from "@/lib/i18n";
 import { SocialIcon } from "./SocialIcon";
-export function Footer(){return <footer className="border-t border-border/70 bg-surface-deep"><div className="mx-auto max-w-7xl px-5 py-10 sm:px-8"><div className="flex flex-col items-center justify-between gap-7 md:flex-row"><p className="text-sm text-muted-foreground">{uiCopy.footerCopyright}</p><nav className="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Footer navigation">{navItems.map(item=><a className="text-xs text-muted-foreground hover:text-foreground" key={item.href} href={`/${item.href}`}>{item.label}</a>)}</nav><div className="flex items-center gap-2">{socials.map(s=><Button asChild key={s.platform} variant="ghost" size="icon"><a href={s.url} target={s.platform==="Email"?undefined:"_blank"} rel="noreferrer" aria-label={s.platform}><SocialIcon social={s}/></a></Button>)}<Button asChild variant="outline" size="icon"><a href="#home" aria-label={uiCopy.backTop} title={uiCopy.backTop}><ArrowUp/></a></Button></div></div><div className="mt-8 flex items-center justify-center gap-2 border-t border-border/60 pt-7"><span className="size-1.5 rounded-full bg-primary"/><p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">{uiCopy.footerBuilt}</p></div></div></footer>}
+export function Footer() {
+  const { t } = useLocale();
+  return <footer className="border-t border-border"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-5 py-10 sm:px-8 md:flex-row">
+    <p className="text-sm text-muted-foreground">{t.footerCopyright}</p>
+    <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Footer">{navItems.map(i => <a key={i.key} href={`/${i.href}`} className="text-xs text-muted-foreground hover:text-foreground">{t.nav[i.key]}</a>)}</nav>
+    <div className="flex items-center gap-1">{socials.map(s => <Button asChild key={s.platform} variant="ghost" size="icon"><a href={s.url} target={s.platform === "Email" ? undefined : "_blank"} rel="noreferrer" aria-label={s.platform}><SocialIcon social={s} /></a></Button>)}<Button asChild variant="outline" size="icon"><a href="#top" aria-label={t.backTop}><ArrowUp /></a></Button></div>
+  </div><p className="pb-8 text-center mono-label">{t.footerBuilt}</p></footer>;
+}

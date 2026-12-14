@@ -1,2 +1,2 @@
-import { personalInfo, socials, stats, languages, experience } from "@/data/portfolio";
-export function useProfile() { return { personalInfo, socials, stats, languages, experience }; }
+import { personalInfo, profileCopy, socials, languages, experience } from "@/data/portfolio";
+export function useProfile() { return { personalInfo, profileCopy, socials, languages, experience }; }

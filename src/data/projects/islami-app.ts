@@ -15,7 +15,6 @@ export const islamiApp: Project = {
   description: "A multilingual Islamic companion combining reading, reflection, and live audio features.",
   longDescription:
     "Islami brings essential daily faith resources into a cohesive mobile application. The experience balances content density with calm navigation across Quran reading, Hadith, digital Tasbeeh, and radio listening — with both dark and light themes.",
-  role: "Built the full Flutter app: tab navigation, Quran and Hadith readers, Tasbeeh counter, radio player, dark/light theming and Arabic/English localization with RTL.",
   problem:
     "Faith resources are often spread across separate tools with inconsistent navigation, visual noise, and limited localization support.",
   solution:

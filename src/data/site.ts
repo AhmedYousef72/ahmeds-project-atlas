@@ -1,5 +1,8 @@
-export const roleTitles = ["Software Engineer", "Flutter Developer", "Mobile App Developer"];
-export const projectFilters = ["All", "Mobile", "AI-ML", "Backend"] as const;
 export const navItems = [
-  {label:"Home",href:"#home"},{label:"About",href:"#about"},{label:"Skills",href:"#skills"},{label:"Projects",href:"#projects"},{label:"Experience",href:"#experience"},{label:"Certificates",href:"#certificates"},{label:"Contact",href:"#contact"},
-];
+  { key: "work", href: "#work" },
+  { key: "about", href: "#about" },
+  { key: "experience", href: "#experience" },
+  { key: "certificates", href: "#certificates" },
+  { key: "contact", href: "#contact" },
+] as const;
+export type NavKey = (typeof navItems)[number]["key"];
