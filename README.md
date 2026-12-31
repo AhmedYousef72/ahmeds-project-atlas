@@ -124,7 +124,7 @@ Include these 8 projects (all details in data file):
 2. Flowery Rider App (Delivery Driver) — https://github.com/AhmedYousef72/flowery_rider_application
 3. Todo App (Firebase Real-time) — https://github.com/AhmedYousef72/todo
 4. Islami App (Quran, Hadith, Tasbeeh, Radio) — https://github.com/AhmedYousef72/Islami_App
-5. Sportify - Court Reservation — https://github.com/AhmedYousef72/CourtReservation
+5. Court Reservation — https://github.com/AhmedYousef72/CourtReservation
 6. E-Commerce Flutter App — https://github.com/AhmedYousef72/E_Commerce-App
 7. Word Frequency Analyzer (Python CLI+GUI) — https://github.com/AhmedYousef72/Word-Frequency-Analyzer
 8. EmoSense (Graduation Project - Multimodal AI Sentiment Analysis) — https://github.com/YoussefSalem582/Emosense-App (Video: https://www.youtube.com/watch?v=dENKfUHi_dg)

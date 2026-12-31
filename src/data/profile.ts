@@ -7,8 +7,8 @@ export const personalInfo = {
   displayName: "Ahmed Yousef",
   initials: "AY",
   title: "Software Engineer | Flutter Developer",
-  shortBio: "Flutter Developer crafting polished mobile apps with clean architecture.",
-  longBio: "I'm a Computer Science graduate from Nile University specializing in Flutter mobile development. I turn designs into polished, responsive apps built with clean architecture, BLoC, and offline-first patterns.",
+  shortBio: "Computer Science graduate from Nile University. I build Flutter apps with BLoC/Cubit and Firebase, and work in teams with Git and pull requests.",
+  longBio: "I'm a Computer Science graduate from Nile University specializing in Flutter mobile development. I build apps with BLoC/Cubit and Firebase, and I work in teams using Git and pull requests.",
   email: "ahmed.yf.el.sayed@gmail.com",
   phone: "+20 106 403 8881",
   location: "Cairo, Egypt",
@@ -21,15 +21,15 @@ export const personalInfo = {
 /** Localized profile text (EN/AR). */
 export const profileCopy: Record<Lang, { headline: string; intro: string; longBio: string; location: string }> = {
   en: {
-    headline: "I build Flutter apps with clean architecture.",
+    headline: "Flutter apps, built to be maintained.",
     intro: personalInfo.shortBio,
     longBio: personalInfo.longBio,
     location: personalInfo.location,
   },
   ar: {
-    headline: "أبني تطبيقات Flutter ببنية نظيفة.",
-    intro: "مطوّر Flutter أصنع تطبيقات جوال مصقولة ببنية برمجية نظيفة.",
-    longBio: "أنا خريج علوم الحاسب من جامعة النيل، متخصص في تطوير تطبيقات الجوال باستخدام Flutter. أحوّل التصاميم إلى تطبيقات مصقولة ومتجاوبة، مبنية بمعمارية نظيفة وBLoC وأنماط العمل دون اتصال.",
+    headline: "تطبيقات Flutter مبنية لتكون قابلة للصيانة.",
+    intro: "خريج علوم الحاسب من جامعة النيل. أبني تطبيقات Flutter باستخدام BLoC/Cubit وFirebase، وأعمل ضمن فرق باستخدام Git وطلبات الدمج.",
+    longBio: "أنا خريج علوم الحاسب من جامعة النيل، متخصص في تطوير تطبيقات الجوال باستخدام Flutter. أبني التطبيقات باستخدام BLoC/Cubit وFirebase، وأعمل ضمن فرق باستخدام Git وطلبات الدمج.",
     location: "القاهرة، مصر",
   },
 };
