@@ -1,3 +1,22 @@
 import type { Project } from "../types";
 
-export const floweryRider: Project = { id:"2", slug:"flowery-rider", name:"Flowery Rider App", tagline:"A focused delivery workflow for drivers, from assignment to completion.", description:"A driver companion that organizes delivery tasks, statuses, and route-ready order context.", longDescription:"Flowery Rider turns the operational side of flower delivery into a clear mobile workflow. Drivers can review assignments, understand each stop, update delivery status, and keep the fulfillment team informed through a dependable state-driven interface.", problem:"Delivery drivers need timely order context and unambiguous status controls while working in changing network conditions and time-sensitive environments.", solution:"The app presents a task-first workflow backed by structured state transitions, concise order details, and resilient handling for in-progress delivery updates.", features:["Assigned delivery queue","Order and customer details","Delivery status progression","Route-ready location context","Clear completion and exception states"], techStack:["Flutter","Dart","Cubit","REST APIs","Dio","Clean Architecture"], category:"Mobile", coverImage:"", screenshots:[], videoUrl:"", githubUrl:"https://github.com/AhmedYousef72/flowery_rider_application", liveUrl:"", featured:true, status:"Team", contribution:["Login","Apply-as-Driver UI","Driver Orders","Order Details"] };
+export const floweryRider: Project = {
+  id: "2", slug: "flowery-rider", name: "Flowery Rider App",
+  tagline: "The delivery-driver app of the Flowery flower-shop system, built by a team.",
+  description: "A team-built driver app: login, driver application, pending and past orders, order details, delivery status and map tracking.",
+  longDescription: "Flowery Rider is the driver app that pairs with the Flowery customer app. Drivers log in or apply to become a driver, see pending orders, accept or reject them, follow a delivery through its status steps, and track it on a map backed by Cloud Firestore. This was a team project built in my Elevate training, and my own parts are listed under My role.",
+  problem: "", solution: "",
+  role: "Team project. I built the screens listed below. Other features of the app were built by my teammates.",
+  features: ["Login, forgot-password and OTP screens", "Apply-as-driver form with vehicle info and photo upload", "Pending orders with accept and reject", "Order history with completed and cancelled orders", "Order details with addresses, items, total and payment method", "Delivery status steps and live map tracking", "Arabic and English with right-to-left layout"],
+  techStack: ["Flutter", "Dart", "Cubit", "Dio", "Retrofit", "Firebase"],
+  techGroups: [
+    { group: "Languages and platform", items: ["Dart", "Flutter"] },
+    { group: "Architecture and state", items: ["Clean Architecture (feature-first)", "Cubit", "get_it and injectable"] },
+    { group: "Backend and data", items: ["REST API with Dio and Retrofit", "Cloud Firestore"] },
+    { group: "Quality", items: ["Unit and widget tests", "GitHub Actions checks"] },
+  ],
+  category: "Mobile", coverImage: "", screenshots: [], videoUrl: "",
+  githubUrl: "https://github.com/momenhaitham/flowery_rider_application", liveUrl: "", featured: true,
+  status: "Team",
+  contribution: ["Login screen", "Apply-as-driver UI", "Driver orders screen", "Order details screen"],
+};
