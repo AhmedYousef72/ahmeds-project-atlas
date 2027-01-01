@@ -16,6 +16,8 @@ export type Project = {
   role?: string; techGroups?: TechGroup[];
   /** Only set when known. */
   status?: ProjectStatus; date?: string;
+  /** Extra labeled repository links, shown instead of the single source button. */
+  links?: { label: string; url: string }[];
   /** Screens/features I personally built (team projects). */
   contribution?: string[];
 };

@@ -27,6 +27,10 @@ export const floweryStore: Project = {
   ],
   videoUrl: "",
   githubUrl: "https://github.com/IslamRamzy444/flowery_store_app", liveUrl: "", featured: true,
+  links: [
+    { label: "Team repository", url: "https://github.com/IslamRamzy444/flowery_store_app" },
+    { label: "My repository (README and screens)", url: "https://github.com/AhmedYousef72/e_commerce_app" },
+  ],
   status: "Team",
   contribution: ["Occasion screen: tabs loaded from the API, products filtered per occasion (PR #7)", "Real-time product search (PR #35)", "Orders screen with Active and Completed tabs (PR #39)", "Notifications screen (PR #41)"],
 };
