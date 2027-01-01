@@ -15,7 +15,7 @@ export const floweryRider: Project = {
     { group: "Backend and data", items: ["REST API with Dio and Retrofit", "Cloud Firestore"] },
     { group: "Quality", items: ["Unit and widget tests", "GitHub Actions checks"] },
   ],
-  category: "Mobile", coverImage: "", screenshots: [], videoUrl: "",
+  category: "Mobile", coverImage: "", screenshots: [], videoUrl: "https://www.youtube.com/watch?v=59NdRJoXVfI",
   githubUrl: "https://github.com/momenhaitham/flowery_rider_application", liveUrl: "", featured: true,
   status: "Team",
   contribution: ["Login screen", "Apply-as-driver UI", "Driver orders screen", "Order details screen"],
