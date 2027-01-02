@@ -10,15 +10,15 @@ export const floweryStore: Project = {
   problem: "", solution: "",
   role: "Team project. I built the screens listed below, each with unit tests. The other screens and features were built by my teammates.",
   features: ["Browse products by category and by occasion", "Real-time product search", "Shopping cart and checkout flow", "Orders screen with Active and Completed tabs", "Notifications screen with read and unread state", "English and Arabic localization"],
-  techStack: ["Flutter", "Dart", "BLoC / Cubit", "Retrofit", "injectable", "Localization"],
+  techStack: ["Flutter", "Dart", "BLoC / Cubit", "Retrofit", "injectable", "Firebase", "Localization"],
   techGroups: [
     { group: "Languages and platform", items: ["Dart", "Flutter"] },
     { group: "Architecture and state", items: ["Clean Architecture (presentation / domain / data)", "BLoC / Cubit", "injectable"] },
-    { group: "Data", items: ["Retrofit", "JSON serialization"] },
+    { group: "Data and backend", items: ["Retrofit", "JSON serialization", "Cloud Firestore for live order tracking"] },
     { group: "Quality", items: ["Unit tests for the screens I built"] },
   ],
   category: "Mobile",
-  coverImage: "/projects/flowery-store/shopping.webp",
+  coverImage: "/projects/flowery-store/cover.webp",
   screenshots: [
     { imageUrl: "/projects/flowery-store/onboarding.webp", label: "Login, sign up and forgot password", group: designGroup },
     { imageUrl: "/projects/flowery-store/shopping.webp", label: "Home, product details and cart", group: designGroup },
