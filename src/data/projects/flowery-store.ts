@@ -1,5 +1,6 @@
 import type { Project } from "../types";
 
+const appGroup = "Running app: screens I built";
 const designGroup = "UI design (provided by the Elevate training)";
 
 export const floweryStore: Project = {
@@ -20,6 +21,9 @@ export const floweryStore: Project = {
   category: "Mobile",
   coverImage: "/projects/flowery-store/cover.webp",
   screenshots: [
+    { imageUrl: "/projects/flowery-store/app-occasion.webp", label: "Occasion screen with tabs and filtered products", group: appGroup },
+    { imageUrl: "/projects/flowery-store/app-search.webp", label: "Real-time search: results and empty state", group: appGroup },
+    { imageUrl: "/projects/flowery-store/app-orders-notifications.webp", label: "Orders and notifications", group: appGroup },
     { imageUrl: "/projects/flowery-store/onboarding.webp", label: "Login, sign up and forgot password", group: designGroup },
     { imageUrl: "/projects/flowery-store/shopping.webp", label: "Home, product details and cart", group: designGroup },
     { imageUrl: "/projects/flowery-store/checkout-delivery.webp", label: "Checkout and delivery tracking", group: designGroup },
